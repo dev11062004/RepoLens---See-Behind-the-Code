@@ -65,9 +65,9 @@ export function FeaturesSection() {
           Built Around the Full Analysis Pipeline
         </h2>
         <p className="text-base md:text-lg text-muted-foreground max-w-3xl mx-auto">
-          Every workflow maps directly to OceanLab&apos;s backend services—from
-          deterministic commit mining and pipeline inspection to RAG and
-          gitingest.
+          Every workflow maps directly to RepoLens&apos;s backend services—from
+          deterministic commit mining and pipeline inspection to pgvector RAG
+          and gitingest.
         </p>
       </motion.div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 relative z-10 border-t border-b border-border">

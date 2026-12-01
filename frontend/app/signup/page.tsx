@@ -77,7 +77,7 @@ function SignupForm() {
       <Card className="w-full max-w-md shadow-sm">
         <CardHeader className="space-y-1.5">
           <CardTitle className="text-2xl font-bold tracking-tight">
-            Create your OceanLab account
+            Create your RepoLens account
           </CardTitle>
           <CardDescription>
             User-scoped repository intelligence stored securely in PostgreSQL.

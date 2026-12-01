@@ -137,7 +137,7 @@ export function QATab({
                   Ask anything about {owner}/{repo}
                 </p>
                 <p className="text-xs text-muted-foreground">
-                  OceanLab retrieves relevant commit history chunks and
+                  RepoLens retrieves relevant commit history chunks and
                   synthesizes concise, evidence-based answers.
                 </p>
               </div>

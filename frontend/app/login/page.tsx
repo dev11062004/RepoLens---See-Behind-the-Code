@@ -100,7 +100,7 @@ function LoginForm() {
       <Card className="w-full max-w-md shadow-sm">
         <CardHeader className="space-y-1.5">
           <CardTitle className="text-2xl font-bold tracking-tight">
-            Sign in to OceanLab
+            Sign in to RepoLens
           </CardTitle>
           <CardDescription>
             Access your saved repository analyses, RAG Q&amp;A, and onboarding

@@ -18,9 +18,9 @@ export function FaqSection() {
   const items = [
     {
       icon: GitCommitHorizontalIcon,
-      title: "What repositories can OceanLab analyze?",
+      title: "What repositories can RepoLens analyze?",
       content:
-        "Any public GitHub repository (or private repository accessible via the configured GITHUB_TOKEN) with at least 10 commits. OceanLab fetches up to 1,000 commits per analysis, selects significant commits and tags for detailed diff inspection, and scores commit message quality.",
+        "Any public GitHub repository (or private repository accessible via the configured GITHUB_TOKEN) with at least 10 commits. RepoLens fetches up to 1,000 commits per analysis, selects significant commits and tags for detailed diff inspection, and scores commit message quality.",
     },
     {
       icon: DatabaseIcon,
@@ -32,7 +32,7 @@ export function FaqSection() {
       icon: CpuIcon,
       title: "How does Repository Q&A work?",
       content:
-        "When an analysis is saved, OceanLab indexes commit summaries, phases, and milestones as vector embeddings in PostgreSQL (pgvector). Questions sent to /api/qa retrieve the top matching chunks and answer strictly from that repository context with up to 5 turns of history.",
+        "When an analysis is saved, RepoLens indexes commit summaries, phases, and milestones as vector embeddings in PostgreSQL (pgvector). Questions sent to /api/qa retrieve the top matching chunks and answer strictly from that repository context with up to 5 turns of history.",
     },
     {
       icon: TerminalIcon,
@@ -55,7 +55,7 @@ export function FaqSection() {
           Frequently Asked Questions
         </h2>
         <p className="text-base md:text-lg text-muted-foreground max-w-3xl mx-auto">
-          Technical details on how OceanLab processes repositories, stores
+          Technical details on how RepoLens processes repositories, stores
           embeddings, and generates documentation.
         </p>
       </div>

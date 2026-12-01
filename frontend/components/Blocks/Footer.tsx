@@ -7,12 +7,12 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="col-span-1">
             <h3 className="text-xl font-bold text-foreground mb-3">
-              OceanLab
+              RepoLens
             </h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Repository intelligence, commit story narration, RAG Q&amp;A, and
-              AI developer onboarding powered by Express, Prisma, pgvector, and
-              gitingest.
+              See behind the code—repository intelligence, commit phase
+              narration, pgvector RAG Q&amp;A, and developer onboarding powered
+              by Express, Prisma, and gitingest.
             </p>
           </div>
 
@@ -87,10 +87,10 @@ export const Footer = () => {
 
         <div className="mt-10 pt-6 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted-foreground">
           <p>
-            &copy; {new Date().getFullYear()} OceanLab X Charusat. Repository
-            Intelligence Platform.
+            &copy; {new Date().getFullYear()} RepoLens. Built for engineering
+            teams and open-source maintainers.
           </p>
-          <p>Strict API integration with OceanLab Backend</p>
+          <p>Express + Prisma + pgvector + Next.js</p>
         </div>
       </div>
     </footer>

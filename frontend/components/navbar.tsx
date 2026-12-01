@@ -79,7 +79,7 @@ export const Navbar = () => {
           <div className="flex w-full items-center justify-between lg:w-auto">
             <Link
               href="/"
-              aria-label="OceanLab home"
+              aria-label="RepoLens home"
               className="flex items-center space-x-2.5"
             >
               <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-primary-foreground">
@@ -87,7 +87,7 @@ export const Navbar = () => {
               </div>
               <div className="flex items-center gap-2">
                 <span className="text-lg font-semibold tracking-tight text-foreground">
-                  OceanLab
+                  RepoLens
                 </span>
                 <span
                   title={

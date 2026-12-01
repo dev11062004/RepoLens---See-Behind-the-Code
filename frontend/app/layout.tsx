@@ -19,9 +19,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "OceanLab — Repository Intelligence & Developer Onboarding",
+  title: "RepoLens — See Behind the Code",
   description:
-    "Analyze GitHub repositories, explore commit phases and heatmaps, inspect contributor impact, ask RAG-powered questions, and generate README and onboarding guides.",
+    "Repository intelligence platform: analyze GitHub commit phases and heatmaps, profile contributor impact, query codebases with pgvector RAG, and generate README and onboarding guides.",
 };
 
 export default function RootLayout({

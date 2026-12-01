@@ -1,6 +1,6 @@
-# OceanLab Backend
+# RepoLens Backend API
 
-Express + TypeScript API for repository intelligence and developer onboarding. It analyzes GitHub repositories, stores user-scoped summaries in PostgreSQL via Prisma, indexes RAG chunks for QA, and serves endpoints used by the OceanLab frontend.
+Express 5 + TypeScript service for repository intelligence, commit analytics, vector RAG Q&A, and developer onboarding. It mines GitHub repositories deterministically, caches user-scoped analyses in PostgreSQL via Prisma, indexes 768-dim embeddings in `pgvector`, and exposes REST endpoints consumed by the RepoLens web workbench.
 
 ## Tech Stack
 
