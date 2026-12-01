@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Build outputs
+dist/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.npm-cache/
+.pip-cache/
+.prisma-cache/
+.tmp/
+.cache/
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db
